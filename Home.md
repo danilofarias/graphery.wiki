@@ -1,1 +1,1 @@
-Welcome to the graphery wiki!
+Welcome to the Graphery wiki!
